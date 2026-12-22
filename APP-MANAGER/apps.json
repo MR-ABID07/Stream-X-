@@ -11,7 +11,7 @@
         "Anime",
         "Music"
       ],
-      "logo": "assets/cineflix.webp",
+      "logo": "assets/cineflix-logo.png",
       "description": "A feature-rich entertainment app bringing movies, series, anime, sports and music together, with extensive playback, privacy and customization options.",
       "features": [
         "Hollywood and Bollywood movies, TV shows and Western TV",
@@ -42,7 +42,7 @@
         "Anime",
         "Music"
       ],
-      "logo": "assets/shiopa.webp",
+      "logo": "assets/shiopa-logo.png",
       "description": "A personalized OTT-style entertainment platform with movies, series, anime and a built-in music section.",
       "features": [
         "Personalized setup with name and preferred genres",
@@ -68,7 +68,7 @@
       "categories": [
         "Movies"
       ],
-      "logo": "assets/moviestream.webp",
+      "logo": "assets/MovieStream.png",
       "description": "A movie and series experience with multi-OTT discovery and YouTube-focused playback features.",
       "features": [
         "Movies and TV series",
@@ -92,7 +92,7 @@
         "Anime",
         "Music"
       ],
-      "logo": "assets/dexta.webp",
+      "logo": "assets/dexta-movie-logo.png",
       "description": "An all-in-one entertainment app with a broad OTT-style catalogue, local music playback and family-oriented content controls.",
       "features": [
         "Multiple OTT content options, according to the owner",
@@ -118,7 +118,7 @@
         "Movies",
         "Anime"
       ],
-      "logo": "assets/cinenova.png",
+      "logo": "assets/cinenova-logo.png",
       "description": "An all-in-one cinema app with a broad entertainment catalogue and an ad-free experience, according to the owner.",
       "features": [
         "Movies, anime and TV series",
@@ -142,7 +142,7 @@
         "Movies",
         "Anime"
       ],
-      "logo": "assets/cinedheu.webp",
+      "logo": "assets/cinedheu-logo.png",
       "description": "A lightweight cinema discovery and streaming app with a dark liquid-glass interface and AI-assisted discovery tools.",
       "features": [
         "Movies, TV series and anime catalogue",
@@ -172,7 +172,7 @@
         "Live TV",
         "Anime"
       ],
-      "logo": "assets/hamyra.png",
+      "logo": "assets/hamyra-logo.png",
       "description": "An entertainment hub combining live television, sports, films, series and YouTube features.",
       "features": [
         "100+ Bangla and international live TV channels, as stated on its website",
@@ -201,7 +201,7 @@
         "Movies",
         "Anime"
       ],
-      "logo": "assets/flixora.png",
+      "logo": "assets/flixora-logo.png",
       "description": "A movie and series discovery app with anime support, an in-app player and downloadable content.",
       "features": [
         "Movies and TV series",
