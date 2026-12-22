@@ -1,0 +1,242 @@
+{
+  "apps": [
+    {
+      "id": "cineflix",
+      "name": "CineFlix",
+      "rank": 1,
+      "version": "2.0.8",
+      "tagline": "All-in-one TV, sports & cinema",
+      "categories": [
+        "Movies",
+        "Anime",
+        "Music"
+      ],
+      "logo": "assets/cineflix.webp",
+      "description": "A feature-rich entertainment app bringing movies, series, anime, sports and music together, with extensive playback, privacy and customization options.",
+      "features": [
+        "Hollywood and Bollywood movies, TV shows and Western TV",
+        "Anime, including a separate AnimeFlix section",
+        "K-drama and C-drama",
+        "Hindi and other dubbed-language options",
+        "Anime viewing and downloads advertised up to 4K",
+        "Built-in music player, high-quality downloads and playlists",
+        "Six-hour free viewing access after watching a 30-second ad",
+        "AdGuard and DNS options in settings",
+        "Incognito mode and protected adult-content mode using a PIN or fingerprint",
+        "Built-in app locker",
+        "Streaming from links and local FTP support"
+      ],
+      "notes": "Feature details are based on the owner’s hands-on description. The six-hour access flow and maximum resolution may vary by content/source.",
+      "download": "https://github.com/Shoron-hossen/cineflix-release/releases/download/2.0.8/Cineflix.v2.0.8.mobile.and.tv.apk",
+      "website": "https://cineflix2.pages.dev/#features",
+      "source": "User-provided details"
+    },
+    {
+      "id": "shiopa",
+      "name": "Shiopa",
+      "rank": 2,
+      "version": "1.1.9",
+      "tagline": "Movies, anime, series & built-in music",
+      "categories": [
+        "Movies",
+        "Anime",
+        "Music"
+      ],
+      "logo": "assets/shiopa.webp",
+      "description": "A personalized OTT-style entertainment platform with movies, series, anime and a built-in music section.",
+      "features": [
+        "Personalized setup with name and preferred genres",
+        "Movies, TV series and anime",
+        "Built-in music section with FLAC downloads",
+        "Live subtitles",
+        "Downloadable content",
+        "Customizable themes and animations",
+        "Adult-content visibility toggle in settings",
+        "Primarily English, with Hindi and other language options"
+      ],
+      "notes": "The owner reports broad device support. The original listing is version 1.1.9; an installed build was reported as 1.1.9.6. Music is confirmed to be inside Shiopa.",
+      "download": "https://help.shiopa.com/dl/v1.1.9/Shiopa-v1.1.9.apk",
+      "website": "https://help.shiopa.com/docs/install",
+      "source": "User-provided details and official install guide"
+    },
+    {
+      "id": "moviestream",
+      "name": "Movie Stream",
+      "rank": 3,
+      "version": "1.0.177 Build 178",
+      "tagline": "Movies & series across OTT sources",
+      "categories": [
+        "Movies"
+      ],
+      "logo": "assets/moviestream.webp",
+      "description": "A movie and series experience with multi-OTT discovery and YouTube-focused playback features.",
+      "features": [
+        "Movies and TV series",
+        "Content discovery across multiple OTT platforms, as described by the owner",
+        "Built-in YouTube Premium-style TV support, as described by the owner",
+        "Android TV-oriented experience"
+      ],
+      "notes": "Version retained from the owner’s original listing. The owner specifically confirmed version 1.0.177 Build 178.",
+      "download": "https://www.moviestream.bond/MovieStream-v1.0.177-build178-release.apk",
+      "website": "https://moviestream.bond/#experience",
+      "source": "User-provided details"
+    },
+    {
+      "id": "dexta",
+      "name": "DEXTA MOVIE",
+      "rank": 4,
+      "version": "Not confirmed",
+      "tagline": "All-in-one entertainment with family controls",
+      "categories": [
+        "Movies",
+        "Anime",
+        "Music"
+      ],
+      "logo": "assets/dexta.webp",
+      "description": "An all-in-one entertainment app with a broad OTT-style catalogue, local music playback and family-oriented content controls.",
+      "features": [
+        "Multiple OTT content options, according to the owner",
+        "Hollywood and Bollywood movies",
+        "Anime and Korean dramas",
+        "Hindi and other language options",
+        "Family Mode and 18+ Mode",
+        "Family PIN support",
+        "Built-in local music player"
+      ],
+      "notes": "The direct APK URL from the original listing was temporary and has expired. Use the official website for current download information.",
+      "download": null,
+      "website": "https://dexta-movie.github.io/#top",
+      "source": "User-provided details"
+    },
+    {
+      "id": "cinenova",
+      "name": "CineNova",
+      "rank": 5,
+      "version": "1.146",
+      "tagline": "Ad-free all-in-one cinema",
+      "categories": [
+        "Movies",
+        "Anime"
+      ],
+      "logo": "assets/cinenova.png",
+      "description": "An all-in-one cinema app with a broad entertainment catalogue and an ad-free experience, according to the owner.",
+      "features": [
+        "Movies, anime and TV series",
+        "Sports and other entertainment options",
+        "No ads, according to the owner",
+        "HD and 4K playback/download options as described in the earlier profile",
+        "Frequent updates, reportedly arriving every two or three days"
+      ],
+      "notes": "Version 1.146 is retained from the owner’s original listing. The owner notes that updates arrive very frequently.",
+      "download": "https://github.com/adriyanmimu-tech/CineNova-Releases/releases/download/v1.146/CineNova-Mobile-release.apk",
+      "website": "https://adriyanmimu-tech.github.io/CineNova-Releases/#home",
+      "source": "User-provided details and release page"
+    },
+    {
+      "id": "cinedheu",
+      "name": "CineDheu",
+      "rank": 6,
+      "version": "1.0.6",
+      "tagline": "Regional & global cinema",
+      "categories": [
+        "Movies",
+        "Anime"
+      ],
+      "logo": "assets/cinedheu.webp",
+      "description": "A lightweight cinema discovery and streaming app with a dark liquid-glass interface and AI-assisted discovery tools.",
+      "features": [
+        "Movies, TV series and anime catalogue",
+        "Browse content from multiple OTT providers",
+        "AI assistant for identifying movies from screenshots",
+        "Bangla and English AI chat and voice search",
+        "Adaptive streaming with Media3 ExoPlayer",
+        "1080p and 4K playback support",
+        "Offline downloads and local backup/restore",
+        "Subtitle Studio with live previews",
+        "Continue Watching and playback controls",
+        "Android TV and Fire TV interface"
+      ],
+      "notes": "No account registration and an ad-free experience are described by the official project page. Music and live TV are not listed in the collected information.",
+      "download": "https://github.com/code9xrs-hub/CineDheu/releases/download/v1.0.6/app-release.apk",
+      "website": "https://code9xrs-hub.github.io/CineDheu/#",
+      "source": "Official project page"
+    },
+    {
+      "id": "hamyra",
+      "name": "Hamyra",
+      "rank": 7,
+      "version": "2.2",
+      "tagline": "Live TV, movies, sports & YouTube",
+      "categories": [
+        "Movies",
+        "Live TV",
+        "Anime"
+      ],
+      "logo": "assets/hamyra.png",
+      "description": "An entertainment hub combining live television, sports, films, series and YouTube features.",
+      "features": [
+        "100+ Bangla and international live TV channels, as stated on its website",
+        "Live cricket and football",
+        "Hollywood, Bollywood and Bangla movies",
+        "Web series, TV shows and Turkish dramas",
+        "Bangla dramas and telefilms",
+        "Anime mentioned on the official website",
+        "Built-in YouTube with HD quality control and Picture-in-Picture",
+        "Offline movie downloads",
+        "Cast to TV",
+        "Android TV and Google TV support"
+      ],
+      "notes": "Version 2.2 is retained from the original listing. Desktop versions are also described on the official website.",
+      "download": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v2.2/Hamyra.apk",
+      "website": "https://www.hamyra.xyz/app",
+      "source": "Official app page"
+    },
+    {
+      "id": "flixora",
+      "name": "Flixora",
+      "rank": 8,
+      "version": "1.0.63",
+      "tagline": "Movies, series & anime",
+      "categories": [
+        "Movies",
+        "Anime"
+      ],
+      "logo": "assets/flixora.png",
+      "description": "A movie and series discovery app with anime support, an in-app player and downloadable content.",
+      "features": [
+        "Movies and TV series",
+        "Anime support",
+        "Built-in video player",
+        "Content downloads",
+        "Subtitles and multiple audio languages",
+        "Streaming-provider discovery and recommendations"
+      ],
+      "notes": "The owner reports no Android TV support and describes the overall experience as not particularly good. The official website describes discovery across streaming providers; availability may vary.",
+      "download": "https://github.com/shohanur2/FLIXORA-DOWNLOADS/releases/download/android-v1.0.63/FLIXORA-v1.0.63.apk",
+      "website": "https://flixora.app/",
+      "source": "User-provided details and official website"
+    },
+    {
+      "id": "netfly",
+      "name": "Netfly",
+      "rank": 9,
+      "version": "3.0.7",
+      "tagline": "English-language movies & series",
+      "categories": [
+        "Movies"
+      ],
+      "logo": null,
+      "initial": "N",
+      "description": "A movie and series app that the owner describes as focused mainly on original and English-language, likely Hollywood, content.",
+      "features": [
+        "Movies and TV series",
+        "Primarily English-language content, according to the owner",
+        "No Indian content available, according to the owner"
+      ],
+      "notes": "The catalogue description is based on the owner’s experience. More detailed features have not yet been confirmed.",
+      "download": "https://github.com/samiulfaysal/NetFly-Apps/releases/download/v3.0.7/Netfly-v3.0.7-universal.apk",
+      "website": "https://github.com/samiulfaysal/NetFly-Apps/releases",
+      "source": "User-provided details and GitHub releases"
+    }
+  ]
+}
