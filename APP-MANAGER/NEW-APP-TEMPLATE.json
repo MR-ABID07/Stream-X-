@@ -1,0 +1,19 @@
+{
+  "id": "unique-app-id",
+  "name": "New App Name",
+  "rank": 10,
+  "version": "1.0.0",
+  "tagline": "A short description shown on the app card",
+  "categories": ["Movies", "Anime"],
+  "logo": "assets/new-app-logo.png",
+  "description": "Write a clear description of the app here.",
+  "features": [
+    "First feature",
+    "Second feature",
+    "Third feature"
+  ],
+  "notes": "Optional notes, limitations, or version details.",
+  "download": "https://example.com/app.apk",
+  "website": "https://example.com/",
+  "source": "Official website and owner-provided details"
+}
