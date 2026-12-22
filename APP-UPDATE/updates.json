@@ -1,0 +1,4 @@
+{
+  "_instructions": "For existing apps ONLY: add an entry under updates using its exact ID. You can change version, download, website, tagline, description, features, notes, categories, or source. Leave an app out if it has no changes. Do not add new apps here; use APP-MANAGER/apps.json for that.",
+  "updates": {}
+}
