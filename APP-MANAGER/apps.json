@@ -103,9 +103,9 @@
         "Family PIN support",
         "Built-in local music player"
       ],
-      "notes": "The direct APK URL from the original listing was temporary and has expired. Use the official website for current download information.",
-      "download": null,
-      "website": "https://dexta-movie.github.io/#top",
+      "notes": "Direct APK download available through the Stream X GitHub releases.",
+      "download": "https://github.com/MR-ABID07/Stream-X-/releases/download/0.218/DEXTA-MOVIE.apk",
+      "website": "https://dexta-movie.github.io/#top"
       "source": "User-provided details"
     },
     {
