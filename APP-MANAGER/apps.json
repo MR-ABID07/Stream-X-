@@ -225,7 +225,7 @@
       "categories": [
         "Movies"
       ],
-      "logo": null,
+      "logo": "assets/favicon.svg",
       "initial": "N",
       "description": "A movie and series app that the owner describes as focused mainly on original and English-language, likely Hollywood, content.",
       "features": [
